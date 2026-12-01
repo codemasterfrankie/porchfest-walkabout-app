@@ -18,7 +18,7 @@ import { getDistanceInMeters } from '../utils/distance'; // gets distance functi
  
 // below: type-checked Date objects
 // actual start and end date for ithaca porchfest 2026, hard coded
-const FESTIVAL_DAY = '2026-09-20';
+const FESTIVAL_DAY = '2026-9-20';
 const FESTIVAL_START = new Date(`${FESTIVAL_DAY}T12:00:00`);
 const FESTIVAL_END = new Date(`${FESTIVAL_DAY}T18:00:00`);
 const PROXIMITY_THRESHOLD_METERS = 50;
