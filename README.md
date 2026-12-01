@@ -29,7 +29,7 @@ This project is in development. Version 1, designed for Ithaca Porchfest only, i
 | Version | What's new | Status |
 | --- | --- | --- |
 | v1 |Designed for Ithaca Porchfest, the app uses location tracking to display name of closest band, with simple before- and after-festival screens. | Complete |
-| v2 | This ithaca app displays porch address, band name, and set duration when close to a porch, as well as a simple chronological overview of bands visited on the after-festival screen. | ToDo |
+| v2 | This ithaca app displays porch address, band name, and set duration when close to a porch, as well as a simple chronological overview of bands visited on the after-festival screen. The app has an updated icon. | ToDo |
 | v3 | Users can "bookmark" bands as they hear them, and the after-festival overview will show all bands heard, with bookmarked bands marked accordingly. The after-festival overview also includes an options to download the band overview and make a Spotify playlist containing music from your visited bands. | ToDo |
 | v4 | The opening screen contains a dropdown option, allowing users to choose from all towns that participate in Porchfest. (This requires implementation of a data collection/data management system, which is yet to be chosen.) | ToDo | 
 
