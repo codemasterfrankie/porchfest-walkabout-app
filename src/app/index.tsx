@@ -12,6 +12,7 @@ import * as Location from 'expo-location'; // location package for dealing with 
 import { useEffect, useState } from 'react';
 import BandScreen from '../components/BandScreen';
 import ComingSoonScreen from '../components/ComingSoonScreen';
+import FindPorchScreen from '../components/FindPorchScreen';
 import SeeYouNextYearScreen from '../components/SeeYouNextYearScreen';
 import { PORCHES, type Porch } from '../data/porches'; // gets porch methods and data
 import { getDistanceInMeters } from '../utils/distance'; // gets distance function
@@ -21,18 +22,18 @@ import { getDistanceInMeters } from '../utils/distance'; // gets distance functi
 const FESTIVAL_DAY = '2026-09-20'; // must be yyyy-mm-dd
 const FESTIVAL_START = new Date(`${FESTIVAL_DAY}T12:00:00-04:00`); // timezone bug, to fix
 const FESTIVAL_END = new Date(`${FESTIVAL_DAY}T18:00:00-04:00`);
-const PROXIMITY_THRESHOLD_METERS = 50;
+export const PROXIMITY_THRESHOLD_METERS = 50; // exporting to FindPorchScreen
 const SET_LENGTH_MINUTES = 60; // sets start on the hour, so assume each one lasts an hour
 
 // for demo
 const DEMO_MODE = true; // set to false during real festival
 //const DEMO_TIME = new Date('2026-09-20T06:00:00'); // before porchfest
-//const DEMO_TIME = new Date('2026-09-20T12:10:00-04:00'); // 12:10
+const DEMO_TIME = new Date('2026-09-20T12:10:00-04:00'); // 12:10
 //const DEMO_TIME = new Date('2026-09-20T14:10:00-04:00'); // 2:10pm
 //const DEMO_TIME = new Date('2026-09-20T16:10:00-04:00'); // 4:10pm
 // below: no one playing at 920 n Tioga at 1, so program chooses neighbor at 914 (26 meters away)
 //const DEMO_TIME = new Date('2026-09-20T13:10:00-04:00');
-const DEMO_TIME = new Date('2026-09-20T20:00:00-04:00'); // after porchfest
+//const DEMO_TIME = new Date('2026-09-20T20:00:00-04:00'); // after porchfest
 //const DEMO_COORDS = { latitude: 42.4505498, longitude: -76.4976759}; // 920 N Tioga
 const DEMO_COORDS = { latitude: 42.4450934, longitude: -76.5009152}; // 111 1st st, Analog Breakdown
  
@@ -141,7 +142,7 @@ export default function Index() {
   if (closestPorch) {
     return <BandScreen bandName = {closestPorch.bandName} address = {closestPorch.address}/>;
   }
-  return <ComingSoonScreen/>;
+  return <FindPorchScreen/>;
 
   // todo: during fest but not near a porch, show 4th screen
 
